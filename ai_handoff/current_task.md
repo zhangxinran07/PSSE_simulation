@@ -9,9 +9,8 @@
 
 **当前无进行中任务，等待派单。**
 
-（上一任务「多 AI 协作交接机制搭建」已于 2026-12-07 完成，见 `progress.md` 同日条目。
-同步方式已定：`bash ~/.workbuddy/skills/codex-cli-bridge/sync_handoff.sh "说明"`，
-推完会打印可直接点开的 GitHub 链接。）
+（自动交接链路已于 2026-12-07 实测打通：WorkBuddy 写 md → Codex 直接读同一文件，
+无需任何"传文件"动作。写台账请用 `append_progress.py`。）
 
 ---
 
